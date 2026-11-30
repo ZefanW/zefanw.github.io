@@ -43,9 +43,9 @@ SAME_AS = [
     "https://x.com/zefan_wang_ai",
 ]
 # Extra pages under this domain that are not covered by their own sitemap.
-EXTRA_PAGES = [HOME + "DRIFT/"]
+EXTRA_PAGES = []
 # Sitemaps of project pages that keep their own.
-EXTRA_SITEMAPS = [HOME + "JustRUA/sitemap.xml"]
+EXTRA_SITEMAPS = [HOME + "JustRUA/sitemap.xml", HOME + "DRIFT/sitemap.xml"]
 
 MONTHS = {m: i for i, m in enumerate(
     ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], 1)}

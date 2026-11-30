@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://zefanw.github.io/sitemap.xml
 Sitemap: https://zefanw.github.io/JustRUA/sitemap.xml
+Sitemap: https://zefanw.github.io/DRIFT/sitemap.xml
